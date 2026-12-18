@@ -1,5 +1,5 @@
 // 讓頁面在沒有網路時也能打開。網頁本身每次優先抓最新版，抓不到才用快取。
-const CACHE = 'exercise-counter-v1';
+const CACHE = 'exercise-counter-v8';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
